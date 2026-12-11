@@ -12,7 +12,7 @@ python run_pipeline.py       # loads into DuckDB, profiles the raw data, runs sq
 python tests.py              # 7 raw tests (must catch the problems) + 31 warehouse tests (must pass)
 python hand_check.py         # recomputes PAR30 (Odisha, Oct 2025) from raw CSVs in pandas
 python smoke_test_dashboard.py   # opens the dashboard headlessly with different filter combinations
-streamlit run dashboard.py   # dashboard (or just run run_all.ps1 / run_all.sh for the first four steps)
+streamlit run dashboard.py   # dashboard (or run run_all.sh for the first four steps)
 ```
 
 ## Files
