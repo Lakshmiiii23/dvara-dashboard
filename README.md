@@ -7,7 +7,7 @@ Invented loan and repayment data for a rural microfinance lender -> DuckDB wareh
 pip install -r requirements.txt   # (requirements-dev.txt adds matplotlib + playwright for the diagram and screenshots)
 python generate_data.py      # makes data/loans.csv, data/repayments.csv and the answer key of seeded problems
 python run_pipeline.py       # loads into DuckDB, profiles the raw data, runs sql/01..03
-python tests.py              # 7 raw tests (must catch the problems) + 29 warehouse tests (must pass)
+python tests.py              # 7 raw tests (must catch the problems) + 31 warehouse tests (must pass)
 python hand_check.py         # recomputes PAR30 (Odisha, Oct 2025) from raw CSVs in pandas
 python smoke_test_dashboard.py   # opens the dashboard headlessly with different filter combinations
 streamlit run dashboard.py   # dashboard (or just run run_all.ps1 / run_all.sh for the first four steps)

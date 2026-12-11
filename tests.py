@@ -40,6 +40,8 @@ MART = [
     ("txn_date_fk", "select 1 from marts.fact_repayment_txns f left join marts.dim_date d using (date_key) where d.date_key is null"),
     ("txn_loan_exists", "select 1 from marts.fact_repayment_txns f left join staging.loans l using (loan_id) where l.loan_id is null"),
     ("loanmonth_branch_fk", "select 1 from marts.fact_loan_monthly f left join marts.dim_branch d using (branch_key) where d.branch_key is null"),
+    ("loanmonth_product_fk", "select 1 from marts.fact_loan_monthly f left join marts.dim_product d using (product_key) where d.product_key is null"),
+    ("loanmonth_segment_fk", "select 1 from marts.fact_loan_monthly f left join marts.dim_borrower_segment d using (segment_key) where d.segment_key is null"),
     ("loanmonth_date_fk", "select 1 from marts.fact_loan_monthly f left join marts.dim_date d using (date_key) where d.date_key is null"),
     # accepted values / ranges
     ("channel_accepted_values", "select channel from marts.fact_repayment_txns where channel not in ('UPI','AePS','Bank Transfer','Cash')"),

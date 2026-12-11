@@ -12,7 +12,7 @@
 | raw_amounts_positive | 6a negatives | 604 | CAUGHT |
 | raw_payment_not_above_total_payable | 6b overpayment | 300 | CAUGHT |
 
-## Mart-layer tests (29 tests, must PASS)
+## Mart-layer tests (31 tests, must PASS)
 
 | test | offending rows | result |
 |---|---|---|
@@ -30,6 +30,8 @@
 | txn_date_fk | 0 | PASS |
 | txn_loan_exists | 0 | PASS |
 | loanmonth_branch_fk | 0 | PASS |
+| loanmonth_product_fk | 0 | PASS |
+| loanmonth_segment_fk | 0 | PASS |
 | loanmonth_date_fk | 0 | PASS |
 | channel_accepted_values | 0 | PASS |
 | no_negative_amounts | 0 | PASS |
