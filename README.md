@@ -1,5 +1,7 @@
 # Financial Inclusion Analytics Warehouse (Task 10)
 
+**Live dashboard:** https://dvara-financial-inclusion.streamlit.app/
+
 Invented loan and repayment data for a rural microfinance lender -> DuckDB warehouse (star schema) -> KPIs -> Streamlit dashboard.
 
 ## How to run
